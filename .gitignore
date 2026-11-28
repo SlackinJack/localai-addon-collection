@@ -1,0 +1,6 @@
+dist/
+selenium-addon-localai-layout/
+*.mod
+*.sum
+*.zip
+/selenium-addon-localai
