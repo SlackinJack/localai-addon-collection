@@ -1,8 +1,8 @@
 {
     "schemaVersion": 1,
-    "id": "selenium-addon-localai",
+    "id": "random-generator-localai",
     "version": "1.0.0",
-    "executable": "selenium-addon-localai",
+    "executable": "random-generator-localai",
     "os": "linux",
     "arch": "amd64",
     "host": {
@@ -27,23 +27,23 @@
         ],
         "skillDefinitions": [
             {
-                "name": "selenium-addon-localai"
+                "name": "random-generator-localai"
             }
         ],
         "toolDefinitions": [
             {
                 "name": "run",
-                "description": "Perform a webpage retrieval using Selenium.",
+                "description": "Get a truly random result from a set of options (formatted as comma separated values).",
                 "kind": "read",
                 "inputSchema": {
                     "type": "object",
                     "properties": {
-                        "page": {
+                        "csv": {
                             "type": "string"
                         }
                     },
                     "required": [
-                        "page"
+                        "csv"
                     ],
                     "additionalProperties": false
                 }

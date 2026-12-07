@@ -1,6 +1,6 @@
 schema: 1
-addon: selenium-addon-localai
-executable: selenium-addon-localai
+addon: random-generator-localai
+executable: random-generator-localai
 manifest: manifest.json
 skills: skills
 platforms:

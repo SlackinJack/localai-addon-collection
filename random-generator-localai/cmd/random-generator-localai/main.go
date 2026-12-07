@@ -5,7 +5,7 @@ import (
 	"github.com/mudler/LocalAI/pkg/addons/contract"
 	"github.com/mudler/LocalAI/pkg/addons/sdk/protocol"
 
-	"slackinjack/selenium-addon-localai/internal/tools"
+	"slackinjack/random-generator-localai/internal/tools"
 )
 
 func main() {

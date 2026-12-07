@@ -1,10 +1,15 @@
-# selenium-addon-localai
+# addon-collection-localai
 
-A Selenium addon for LocalAI. Creates a .venv in /tmp to install dependencies.
+A collection of (Python) addons for LocalAI.
 
 
-## Notes:
+## Selenium-Addon-LocalAI
+- Uses Selenium to get webpages, when other web addons fail.
 - You need to manually install `chromium-chromedriver`, `chromium-browser` from your package manager.
+
+
+## Random-Generator-LocalAI
+- Uses random module to generate a (truly) random value.
 
 
 ## Test Environment:
