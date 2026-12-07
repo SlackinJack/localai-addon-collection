@@ -12,5 +12,9 @@ A collection of (Python) addons for LocalAI.
 - Uses random module to generate a (truly) random value.
 
 
+## YouTube-Transcript-LocalAI
+- Uses youtube_transcript_api to fetch transcripts for YouTube videos.
+
+
 ## Test Environment:
 - LocalAI v5.0.1

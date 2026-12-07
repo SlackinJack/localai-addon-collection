@@ -1,0 +1,10 @@
+schema: 1
+addon: youtube-transcript-localai
+executable: youtube-transcript-localai
+manifest: manifest.json
+skills: skills
+platforms:
+  - platform: linux/amd64
+    enabled: true
+    runner: ubuntu-24.04
+    native_check: executable-start
